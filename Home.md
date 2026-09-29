@@ -1,2 +1,3 @@
 stage=baseline
 message=controlled synthetic wiki test
+api_key=CW_LAB_ONLY_WIKI_V01_8mQ4p9T2r6K7
